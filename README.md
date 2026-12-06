@@ -36,7 +36,7 @@ Não há dependências nem etapa de build. Como os scripts são módulos ES, sir
 python3 -m http.server 8000
 ```
 
-Depois acesse `http://localhost:8000`. Os ícones (Boxicons e Remix Icon) e as fontes são carregados por CDN, portanto é necessário acesso à internet.
+Depois acesse `http://localhost:8000`. Os ícones (Boxicons) e as fontes são carregados por CDN, portanto é necessário acesso à internet.
 
 ## Tecnologias
 
